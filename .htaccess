@@ -1,0 +1,3 @@
+# Simple redirect from root to public directory
+RewriteEngine On
+RewriteRule ^$ public/ [L,R=301]
